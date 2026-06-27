@@ -1,0 +1,8 @@
+# Бинарники
+go-shortener
+*.exe
+
+# Покрытие тестов
+*.out
+
+.DS_Store
